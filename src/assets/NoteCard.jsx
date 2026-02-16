@@ -1,17 +1,14 @@
-export default function NoteCard() {
+const NoteCard = ({ title, details }) => {
   return (
-    <div
-      className="bg-white/5 backdrop-blur-lg p-6 rounded-xl border border-white/10 shadow-lg
-      hover:shadow-indigo-500/30 hover:border-indigo-500 transition-all duration-300
-      hover:-translate-y-2 cursor-pointer group relative"
-    >
-      <p className="text-gray-200 leading-relaxed">
-        This is a sample note. Clean UI, soft glass effect and smooth hover animation.
+    <div className="bg-white/10 p-5 rounded-xl border border-white/10">
+      <h3 className="text-lg font-semibold text-indigo-400">
+        {title}
+      </h3>
+      <p className="text-gray-300 mt-2">
+        {details}
       </p>
-
-      <span className="absolute top-3 right-4 text-red-400 opacity-0 group-hover:opacity-100 transition">
-        ✕
-      </span>
     </div>
   );
-}
+};
+
+export default NoteCard;
